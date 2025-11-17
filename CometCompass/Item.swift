@@ -1,10 +1,3 @@
-//
-//  Item.swift
-//  CometCompass
-//
-//  Created by Sabrina Mohanty on 11/13/25.
-//
-
 import Foundation
 import SwiftData
 

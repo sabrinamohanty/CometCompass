@@ -1,6 +1,7 @@
 {
   "images" : [
     {
+      "filename" : "appstore.png",
       "idiom" : "universal",
       "platform" : "ios",
       "size" : "1024x1024"
@@ -12,6 +13,7 @@
           "value" : "dark"
         }
       ],
+      "filename" : "appstore 1.png",
       "idiom" : "universal",
       "platform" : "ios",
       "size" : "1024x1024"
@@ -23,16 +25,19 @@
           "value" : "tinted"
         }
       ],
+      "filename" : "appstore 2.png",
       "idiom" : "universal",
       "platform" : "ios",
       "size" : "1024x1024"
     },
     {
+      "filename" : "cropped.jpg",
       "idiom" : "mac",
       "scale" : "1x",
       "size" : "16x16"
     },
     {
+      "filename" : "cropped (1).jpg",
       "idiom" : "mac",
       "scale" : "2x",
       "size" : "16x16"
